@@ -1,0 +1,28 @@
+font-family = MesloLGS NF
+font-size = 15
+cursor-style = bar
+cursor-style-blink = false
+background-opacity = 0.92
+background-blur-radius = 20
+window-padding-x = 12
+window-padding-y = 10
+macos-titlebar-style = transparent
+
+# Everforest Dark Hard —— 森林绿柔和色调,设计目标就是久看不累
+theme = Everforest Dark Hard
+
+# 微调:光标用 Everforest 的 aqua,在暖绿背景上清晰但不刺眼
+cursor-color = 83c092
+selection-background = 4f585e
+selection-foreground = d3c6aa
+adjust-cell-height = 20%
+mouse-scroll-multiplier = discrete:1
+window-vsync = true
+macos-option-as-alt = true
+# ---------- 着色器 (GLSL 特效) ----------
+# 多个 custom-shader 会按顺序叠加。想关掉某个,在那行前加 # 即可。
+# 光标辉光拖尾 (轻量,移动光标时有火焰/发光拖影)
+# custom-shader = shaders/cursor_blaze.glsl
+# CRT 老显示器 (已关闭。想重新开启把下面这行前的 # 去掉)
+# custom-shader = shaders/bettercrt.glsl
+custom-shader-animation = true
